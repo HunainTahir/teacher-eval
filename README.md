@@ -1,9 +1,10 @@
-# Teacher Eval
+# Naino Solutions website
 
-The Privacy Policy, Terms of Use and account deletion pages for the Teacher Eval app.
+The home page of Naino Solutions, the Meet the CEO page, and the Teacher Eval app's Privacy Policy, Terms of Use and account deletion pages. Plain HTML and CSS, served by GitHub Pages.
 
-- [Privacy Policy](https://hunaintahir.github.io/teacher-eval/privacy.html)
-- [Terms of Use](https://hunaintahir.github.io/teacher-eval/terms.html)
-- [Delete your account](https://hunaintahir.github.io/teacher-eval/delete-account.html)
+- `index.html`, `ceo.html`, `style.css`, `img/`: the website
+- `privacy.html`, `terms.html`, `delete-account.html`: the Teacher Eval policies
+
+Photos: StockSnap (CC0) by Ilya Pavlov, Green Chameleon, Wilfred Iven and HD Wallpapers. Technology icons: Simple Icons (CC0); the names and logos belong to their owners.
 
 Hunain Tahir, Naino Solutions · nainosolutions@gmail.com
