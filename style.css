@@ -122,3 +122,4 @@ tbody th{font-weight:700}td{color:var(--soft)}td:last-child{white-space:nowrap}
 @media(max-width:900px){.round{max-width:380px}}
 @media(max-width:600px){.te .mark{width:270px;top:-34px;right:-90px;opacity:.42}.te h3{max-width:72%}.te>p:first-of-type{max-width:58%}}
 .blue .btn.line{background:none;color:var(--deep);border-color:var(--deep)}.blue .btn.line:hover{background:#7fd3f9}
+.proj .te{grid-row:span 2}.proj .kid img{display:block;border-radius:22px}.proj .kid .chips{margin-bottom:8px}
