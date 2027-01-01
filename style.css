@@ -137,6 +137,7 @@ tbody th{font-weight:700}td{color:var(--soft)}td:last-child{white-space:nowrap}
 .kid .chips li{padding-inline:2px}
 .proj .kid>p:first-of-type{margin-bottom:22px}
 .get{display:flex;align-items:center;gap:20px;margin-top:22px}.get img{flex:none;width:148px;height:148px;border-radius:12px}.proj .get p{margin-top:0}.get strong{color:var(--ink);font-size:20px}
+.proj .note{margin-top:20px;padding:14px 16px;border:1px solid #f5b942;border-radius:12px;background:#2a2008;color:#fbe7b8;font-size:16px;line-height:1.5}.note strong{display:block;color:#ffd166}
 @media(max-width:420px){.get{flex-direction:column;align-items:flex-start}}
 @media(max-width:1200px){.proj{grid-template-rows:auto auto}.proj .te{grid-row:auto;grid-column:1/-1}.proj .kid h3,.proj .soon h3{font-size:28px}}
 @media(max-width:900px){.cards:has(.pic){grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.pic>div{padding:0 18px 22px}}
